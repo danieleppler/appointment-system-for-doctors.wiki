@@ -1,7 +1,7 @@
 ## appointment system for doctors
 
 # Intro
-Appointment managment system for patients and doctors. I used android studio IDE and wrote the code in Java PL.
+Appointment management system for patients and doctors. I used android studio IDE and wrote the code in Java PL.
 For saving the data I used Google Firebase DB. I also used firebase authentication for the SignUp/Login process.
 The application offers the following features for the use of doctors and patients : 
 **Patients **-  1. View a list of doctors, filter it by if the doctor is available right now.
@@ -16,6 +16,8 @@ The application offers the following features for the use of doctors and patient
 The application runs on a shared database and listens to real-time changes. I basically chose to work with Firebase because of the dynamic way you
 can save data. The DB is constructed by 3 big real-time databases.
 The DB is filled with some test data so you won't need to signup a couple of real patients ( real emails required) 
+existing patient details log in - username: p111111111, password: 111111111, email : Danieleppler51@gmail.com
+existing doctor details log in - username: i111111111, password: 111111111, email : doctesttask@gmail.com
  Link to view the interior of the DB: https://console.firebase.google.com/u/0/project/appointment-system-for-doctors/database/appointment-system-for-doctors-default-rtdb/data
 
 ## Packages API
@@ -31,7 +33,7 @@ The DB is filled with some test data so you won't need to signup a couple of rea
 ## Points of improvement 
 1. Minimizing the sign-up view, can dedicate one screen to the mutual details of patient and doctor and then split the views.
 2. Changing the listview to recycler view, I learned too late that is more convenient to use and has more design options.
-3. some Show_Wl(show the waiting list) and forWard_WL(update the waiting list) can be used same to doctors and patients, I couldn't figure out how in the restricted time because when I tried to define the function as static the asynchronous way that the function that invokes data from the DB works I got wrong reasults. 
+3. some Show_Wl(show the waiting list) and forWard_WL(update the waiting list) can be used same to doctors and patients, I couldn't figure out how in the restricted time because when I tried to define the function as static the asynchronous way that the function that invokes data from the DB works I got wrong results. 
 
 
 
